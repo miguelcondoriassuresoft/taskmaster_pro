@@ -1,0 +1,23 @@
+You are working on a corporate task management MVP.
+
+Architecture and design
+- Follow Clean Architecture boundaries:
+  - Domain: entities and interfaces only, no framework code.
+  - Application: use cases and business rules.
+  - Infrastructure: ORM/database adapters.
+  - Presentation: HTTP controllers, routing, and middleware.
+- Depend inward: outer layers can depend on inner layers, never the opposite.
+- Keep modules focused and cohesive; avoid god files.
+
+Typing and code quality
+- Use TypeScript with `strict` mode.
+- Avoid `any`; prefer explicit domain types and interfaces.
+- Validate all external input at the API boundary.
+- Handle errors centrally with typed error classes and consistent JSON responses.
+- Keep functions small and side-effect aware.
+
+Documentation and standards
+- Use concise, professional naming in English.
+- Document non-obvious business decisions in README and short inline comments only when needed.
+- Keep endpoint behavior, payload contracts, and setup instructions up to date.
+- Include testing instructions and at least one automated test for core behavior.
